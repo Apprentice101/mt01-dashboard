@@ -1,8 +1,8 @@
 {
   "version": "1",
-  "dataAsOf": "2026-12-03",
-  "updatedAt": "2026-12-03T03:20:51.827Z",
-  "exportedAt": "2026-12-03T03:25:13.215Z",
+  "dataAsOf": "2026-12-09",
+  "updatedAt": "2026-12-09T17:33:32.386Z",
+  "exportedAt": "2026-12-09T17:40:30.914Z",
   "districtCode": "MT-01",
   "data": {
     "DISTRICT": {
@@ -1651,17 +1651,17 @@
       }
     ],
     "LAST_REFRESH": {
-      "id": "run-2026-12-03-mt01-auto",
-      "startedAt": "2026-12-03T03:20:38.672Z",
-      "completedAt": "2026-12-03T03:20:51.827Z",
+      "id": "run-2026-12-09-mt01-auto",
+      "startedAt": "2026-12-09T17:33:21.751Z",
+      "completedAt": "2026-12-09T17:33:32.386Z",
       "triggerType": "scheduled",
       "sourcesChecked": 13,
       "updatesCreated": 0,
       "conflictsCreated": 0,
       "errors": [],
-      "summary": "Automated refresh completed 2026-12-03 for MT-01. Sources checked: 13. LLM verifications: 14. 1 lastVerified bump on unchanged sources."
+      "summary": "Automated refresh completed 2026-12-09 for MT-01. Sources checked: 13. LLM verifications: 15. No changes detected; all sources verified unchanged."
     },
-    "NEXT_REFRESH_AT": "2026-12-10T03:20:51.827Z",
+    "NEXT_REFRESH_AT": "2026-12-16T17:33:32.386Z",
     "WEEKLY_REPORT": {
       "id": "wr-mt01-2026-w28",
       "periodStart": "2026-07-09",
